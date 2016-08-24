@@ -1,0 +1,4 @@
+# Property-xRM 
+Property-xRM is a Microsoft Gulf Award Winning Property Management CRM Software Suite that has been implemented to several Real Estate companies across the region. It carries the latest standards for Property Management Technology. Property-xRM (Available on both on-premise and cloud) blends stylish design, evolving technologies, and thoughtful features. Our property sales software is particularly developed for professional property sales. Our property sales software packages are developed for successful implementation and growth of your business, Our property sales software is entirely modifiable and cooperative, granting you to completely focus on your marketing and sales.Property Management CRM provides a full range of management services. Real Estate is all about individuals. Property-xRM keeps you connected.
+Visit - [Property-xRM](http://www.propertyxrm.com/)
+
